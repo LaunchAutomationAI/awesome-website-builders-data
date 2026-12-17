@@ -1,8 +1,7 @@
 ## Pricing
 
-Freemium. The preview is free; publishing plans are listed on the official site.
+Paid. The preview is free and needs no card; publishing costs $19 a month or $97 a year.
 
 ## Links
 
 - Website: <https://tryinstantsite.com/>
-- GEO guide: <https://tryinstantsite.com/guides/geo-optimization-for-small-business.html>
