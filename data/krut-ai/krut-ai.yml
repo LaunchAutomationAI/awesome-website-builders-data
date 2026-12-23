@@ -1,5 +1,5 @@
 name: "Krut AI"
-description: "AI app builder from Agvik AILabs in Bengaluru. Describe an app in plain English and it builds a full-stack Next.js app with Google sign-in and a PostgreSQL database, then publishes it with HTTPS on a krut.ai address or a domain you own. The Free plan hosts one app with a small \"Built on Krut\" badge; paid plans from $19/month."
+description: "AI app builder from Agvik AILabs in Bengaluru. Describe an app in plain English and it builds a full-stack Next.js app with Google sign-in and a PostgreSQL database, then publishes it with HTTPS on a krut.ai address or a domain you own. The Free plan hosts one app with a small \"Built on Krut\" badge; paid plans from ₹1,900/month."
 source_url: "https://krut.ai/"
 category: "AI Website Builders"
 tags:
@@ -9,5 +9,5 @@ tags:
   - "database"
   - "freemium"
 icon_url: "https://krut.ai/icon.png"
-markdown: "## Pricing\n\nFreemium. The Free plan hosts one published app with HTTPS on a krut.ai address or a domain you own, with a small \"Built on Krut\" badge on the app, plus a daily building allowance; Starter $19/month; Pro $49/month.\n\n## Links\n\n- Website: <https://krut.ai/>\n- Pricing: <https://krut.ai/pricing>\n"
+markdown: "## Pricing\n\nFreemium. The Free plan hosts one published app with HTTPS on a krut.ai address or a domain you own, with a small \"Built on Krut\" badge on the app, plus a daily building allowance; Starter ₹1,900/month; Pro ₹4,900/month (prices are in Indian rupees).\n\n## Links\n\n- Website: <https://krut.ai/>\n- Pricing: <https://krut.ai/pricing>\n"
 updated_at: "2026-12-22 19:56"
